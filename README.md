@@ -57,10 +57,12 @@ Quarto will generate `template.html` locally so you can review the result in a b
 
 ## Use it as a template
 
-After publishing this repository on GitHub, consumers can scaffold from it with:
+This repository is published at `https://github.com/j-jayes/nexer-sass`.
+
+To scaffold from it with Quarto, run:
 
 ```bash
-quarto use template <org-or-user>/<repo>
+quarto use template j-jayes/nexer-sass
 ```
 
 Quarto will copy the extension and the starter deck into the target directory.
