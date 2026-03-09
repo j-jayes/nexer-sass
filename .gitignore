@@ -1,0 +1,6 @@
+_site/
+_output/
+.quarto/
+.quarto-*/
+*_files/
+template.html
